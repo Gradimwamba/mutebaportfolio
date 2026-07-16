@@ -1,0 +1,2 @@
+/* Tokens de couleur, typographie et espacements du portfolio. */
+:root{--navy:#081229;--blue:#102B5C;--royal:#164C96;--accent:#2F80ED;--cyan:#4FB3FF;--white:#fff;--paper:#F7F8FA;--line:#D8DEE9;--ink:#111827;--muted:#5a6576;--font:Inter,Manrope,"Plus Jakarta Sans",system-ui,sans-serif;--shadow:0 16px 40px rgba(8,18,41,.1);--radius:18px;--container:1180px}
